@@ -1,5 +1,9 @@
 # North Star Bakery
 
-Sophia Touchstone 3. Four static HTML pages with a shared mobile-first CSS stylesheet. Official client media are included; the video was re-encoded to reduce upload size. The original welcome audio is used on the About page; the alternate mixed track is also included.
+This is my Touchstone 3 project for the Introduction to Web Development course at Sophia.
 
-Upload all files and the assets folder at the root of a public GitHub repository. Enable Pages from `main` and `/(root)`. Open `index.html` to preview locally. The contact form demonstrates HTML validation only; it has no server endpoint.
+The website includes four pages: Home, Products, About the Bakery, and Contact and Pre-orders.
+
+I used HTML and CSS to create a consistent design and make the website responsive on both desktop and mobile devices.
+
+All images, audio, and video are from the client materials provided by Sophia.

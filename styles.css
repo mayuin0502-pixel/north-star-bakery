@@ -50,3 +50,12 @@ header > p { display: flex; align-items: center; gap: .65rem; }
 .brand-logo { width: 66px; height: auto; flex: 0 0 auto; border-radius: .25rem; }
 video { display: block; width: 100%; max-width: 100%; height: auto; border-radius: .25rem; margin-bottom: .8rem; }
 .products section > img { margin-bottom: .8rem; }
+
+/* Favorites and form feedback */
+#favorites-panel { margin-bottom: 1.5rem; }
+.favorite-options { display: flex; flex-wrap: wrap; gap: .6rem; margin: .7rem 0; }
+.favorite-options button[aria-pressed="true"] { background: var(--cream); color: var(--brown); box-shadow: inset 0 0 0 2px var(--brown); }
+.field-error { color: var(--brown); font-size: .9rem; font-weight: bold; }
+[aria-invalid="true"] { border: 2px solid var(--brown); }
+#form-status:empty { display: none; }
+.form-note { font-size: .9rem; }
